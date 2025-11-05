@@ -48,12 +48,73 @@ compras.splice(3, 1); // Remove "Lava e Seca"
 
 console.log("Array DEPOIS do splice:", compras); // Agora o array tem 6 itens
 
-//Objetos{}
+// 3. OBJETOS {}
+// Objetos são coleções de propriedades organizadas em pares CHAVE:VALOR
 
-let aluno ={
-    nome : "Geovanna Mariana",
-    idade:18,
-    desafioEntregue: true,
-    comidaFavorita: "Sushi",
-    
+let aluno = {
+  nome: "Giovana Lucia", // chave: nome | valor: "Giovana Lucia"
+  idade: 18, // chave: idade | valor: 18
+  entregouDesafio: true, // chave: entregouDesafio | valor: true
+  comidaFavorita: "sushi", // chave: comidaFavorita | valor: "sushi"
+};
+
+// Podemos acessar valores específicos:
+console.log(aluno.nome); // Mostra "Giovana Lucia"
+console.log(aluno.idade); // Mostra 18
+
+// Alterar um valor existente:
+aluno.idade = 19;
+console.log(aluno);
+
+// Adicionar uma nova propriedade:
+aluno.cidade = "Campinas";
+console.log(aluno);
+
+// Remover uma propriedade com DELETE:
+delete aluno.idade;
+console.log(aluno);
+
+//  4. ARRAY DE OBJETOS
+
+let alunosVnw = [
+  {
+    nome: "Lays Silva",
+    email: "lays123@gmail.com",
+  },
+  {
+    nome: "Bruno Martis",
+    email: "bruno123@gmail.com",
+  },
+  {
+    nome: "Angelo Gabriel",
+    email: "angelo123@gmail.com",
+  },
+];
+
+console.log(alunosVnw);
+
+// 5. FUNÇÕES
+// Funções são blocos de código que executam uma tarefa específica.
+// Elas ajudam a reutilizar código e deixar o programa mais organizado.
+
+function nomeDaFuncao() {
+  // Aqui dentro vai o código da tarefa que a função deve executar.
 }
+
+// Exemplo de função simples:
+function boasVindas() {
+  console.log("Seja bem-vindo!!");
+}
+
+// boasVindas(); // Chamando a função
+
+// FUNÇÃO COM PARÂMETRO (ARROW FUNCTION)
+// Podemos passar informações para a função através de PARÂMETROS.
+
+const nome = (meuNome) => {
+  console.log("Olá, " + meuNome);
+};
+
+// Chamando a função e passando diferentes valores:
+nome("Izabela");
+nome("Lucas");
